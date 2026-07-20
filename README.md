@@ -325,7 +325,6 @@ open-tacacs/
 ├── start.sh                  # Quick-start script (manual run)
 ├── install-service.sh        # One-command systemd production install
 ├── tacacs.service.example    # Systemd unit template
-├── DEPLOYMENT_CHECKLIST.md   # Full pre/post-deployment checklist
 ├── VERSION                   # Version and supported-device info
 ├── LICENSE                   # Unlicense (public domain)
 └── README.md                 # This file
