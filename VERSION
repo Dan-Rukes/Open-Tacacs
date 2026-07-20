@@ -1,0 +1,21 @@
+open-tacacs
+Version: 1.0.0
+Release Date: 2024-12-11
+Python: 3.6+
+
+Features:
+- Active Directory authentication
+- Multi-vendor support (Juniper, ADVA, RAD, Cisco)
+- Auto-detection of device types
+- PAP, CHAP, ASCII authentication methods
+- Privilege level mapping (1-15)
+- Group-based authorization
+
+Dependencies:
+- ldap3==2.9.1
+
+Supported Devices:
+- Juniper MX/QFX series
+- Cisco ASR 9000/920
+- ADVA FSP 150
+- RAD ETX-2

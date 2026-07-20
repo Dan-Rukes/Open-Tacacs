@@ -1,0 +1,53 @@
+[tacacs]
+listen_address = 0.0.0.0
+listen_port = 49
+secret_key = YOUR_TACACS_SECRET_KEY
+
+[active_directory]
+server = YOUR_AD_SERVER_IP
+domain = YOUR_DOMAIN
+base_dn = DC=example,DC=com
+# Optional service account, used ONLY to look up a user's group membership
+# after their own password has already been verified. Only needed if your
+# AD does not allow regular users to search LDAP themselves. Leave both
+# blank to use the authenticating user's own connection for the lookup.
+bind_user = 
+bind_password = 
+
+[permissions]
+admin_group = YOUR_ADMIN_GROUP
+operator_group = YOUR_OPERATOR_GROUP
+privilege_1 = 
+privilege_2 = 
+privilege_3 = 
+privilege_4 = 
+privilege_5 = 
+privilege_6 = 
+privilege_7 = 
+privilege_8 = 
+privilege_9 = YOUR_OPERATOR_GROUP
+privilege_10 = 
+privilege_11 = 
+privilege_12 = 
+privilege_13 = 
+privilege_14 = 
+privilege_15 = YOUR_ADMIN_GROUP
+
+[devices]
+# Comma-separated list of device IPs that should be treated as ADVA116
+# (needed because ADVA116 requires vendor-specific PAP/authorization handling)
+adva116_ips = 
+
+# Optional: comma-separated IP prefixes for range-based vendor detection,
+# useful if Juniper/RAD devices live in predictable, distinct subnets.
+# Leave empty to disable (auto-detection still works via other methods).
+juniper_ip_prefixes = 
+rad_ip_prefixes = 
+
+[chap]
+# CHAP support is limited: TACACS+ CHAP requires the server to know the
+# plaintext password to compute the expected hash, which Active Directory
+# does not expose. If you need CHAP for a specific lab device, list known
+# test passwords here (comma-separated). Leave empty to disable CHAP auth
+# (PAP/ASCII auth against AD still works normally without this).
+test_passwords = 
