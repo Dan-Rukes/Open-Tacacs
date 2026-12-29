@@ -184,7 +184,7 @@ sudo systemctl status tacacs.service
 
 ## Network Device Configuration
 
-### Juniper MX/QFX
+### Juniper (Junos)
 
 ```
 set system tacplus-server 192.168.1.100 secret "YOUR_SHARED_SECRET"
@@ -200,7 +200,7 @@ set system login user remote-readwrite class tacacs-readwrite
 set system login user remote-readonly class tacacs-readonly
 ```
 
-### Cisco ASR/IOS-XR
+### Cisco (IOS / IOS-XR)
 
 ```
 tacacs-server host 192.168.1.100 key YOUR_SHARED_SECRET
@@ -209,7 +209,7 @@ aaa authentication login default group tacacs+ local
 aaa authorization exec default group tacacs+ local
 ```
 
-### ADVA FSP 150
+### ADVA
 
 ```
 # Enable TACACS+ in web UI or CLI
@@ -218,7 +218,7 @@ tacacs-server key YOUR_SHARED_SECRET
 aaa authentication login default tacacs+ local
 ```
 
-### RAD ETX-2
+### RAD
 
 ```
 # Configure via web interface:

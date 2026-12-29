@@ -15,7 +15,4 @@ Dependencies:
 - ldap3==2.9.1
 
 Supported Devices:
-- Juniper MX/QFX series
-- Cisco ASR 9000/920
-- ADVA FSP 150
-- RAD ETX-2
+- Tested with Juniper, Cisco, ADVA and RAD devices
